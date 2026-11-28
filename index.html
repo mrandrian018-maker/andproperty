@@ -356,16 +356,16 @@ const WA_ADMIN = "628161844494";
 // GALERI BISA DITAMBAHKAN PER RUMAH
 // =====================================
 const properties = [
+
+const properties = [
  {
   id:1,
   type:"Rumah",
   name:"Rumah Kavling Lebak Wangi",
   location:"Lebak Wangi, Tangerang",
   price:200000000,
-  land:50,
-  building:50,
-  bedrooms:2,
-  bathrooms:1,
+  land:50,building:50,
+  bedrooms:2,bathrooms:1,
   status:"Tersedia",
   image:"images/rumah-1.jpg",
   gallery:[
@@ -376,7 +376,7 @@ const properties = [
    "images/rumah-1-dapur.jpg",
    "images/rumah-1-teras.jpg"
   ],
-  description:"Rumah minimalis dengan desain nyaman untuk keluarga. Lokasi strategis di kawasan Lebak Wangi, Tangerang."
+  description:"Rumah minimalis nyaman untuk keluarga di kawasan Lebak Wangi."
  },
  {
   id:2,
@@ -384,14 +384,19 @@ const properties = [
   name:"Rumah Modern Tangerang",
   location:"Tangerang, Banten",
   price:285000000,
-  land:72,
-  building:50,
-  bedrooms:2,
-  bathrooms:1,
+  land:72,building:50,
+  bedrooms:2,bathrooms:1,
   status:"Tersedia",
   image:"images/rumah-2.jpg",
-  gallery:["images/rumah-2.jpg"],
-  description:"Rumah modern dengan lingkungan nyaman dan akses mudah ke berbagai fasilitas."
+  gallery:[
+   "images/rumah-2.jpg",
+   "images/rumah-2-ruang-tamu.jpg",
+   "images/rumah-2-kamar-tidur.jpg",
+   "images/rumah-2-kamar-mandi.jpg",
+   "images/rumah-2-dapur.jpg",
+   "images/rumah-2-teras.jpg"
+  ],
+  description:"Rumah modern dengan lingkungan nyaman dan akses mudah."
  },
  {
   id:3,
@@ -399,14 +404,19 @@ const properties = [
   name:"Rumah Keluarga Strategis",
   location:"Pasar Kemis, Tangerang",
   price:320000000,
-  land:90,
-  building:60,
-  bedrooms:3,
-  bathrooms:2,
+  land:90,building:60,
+  bedrooms:3,bathrooms:2,
   status:"Terjual",
   image:"images/rumah-3.jpg",
-  gallery:["images/rumah-3.jpg"],
-  description:"Rumah keluarga dengan ukuran luas dan lingkungan hunian yang nyaman."
+  gallery:[
+   "images/rumah-3.jpg",
+   "images/rumah-3-ruang-tamu.jpg",
+   "images/rumah-3-kamar-tidur.jpg",
+   "images/rumah-3-kamar-mandi.jpg",
+   "images/rumah-3-dapur.jpg",
+   "images/rumah-3-teras.jpg"
+  ],
+  description:"Rumah keluarga dengan ukuran luas dan lingkungan nyaman."
  },
  {
   id:4,
@@ -414,14 +424,17 @@ const properties = [
   name:"Tanah Kavling Lebak Wangi",
   location:"Lebak Wangi, Tangerang",
   price:120000000,
-  land:72,
-  building:0,
-  bedrooms:0,
-  bathrooms:0,
+  land:72,building:0,
+  bedrooms:0,bathrooms:0,
   status:"Tersedia",
   image:"images/tanah-1.jpg",
-  gallery:["images/tanah-1.jpg"],
-  description:"Tanah kavling cocok untuk pembangunan rumah pribadi maupun investasi."
+  gallery:[
+   "images/tanah-1.jpg",
+   "images/tanah-1-tampak-depan.jpg",
+   "images/tanah-1-akses-jalan.jpg",
+   "images/tanah-1-area-sekitar.jpg"
+  ],
+  description:"Tanah kavling cocok untuk pembangunan rumah maupun investasi."
  },
  {
   id:5,
@@ -429,17 +442,20 @@ const properties = [
   name:"Tanah Strategis Tangerang",
   location:"Tangerang, Banten",
   price:175000000,
-  land:100,
-  building:0,
-  bedrooms:0,
-  bathrooms:0,
+  land:100,building:0,
+  bedrooms:0,bathrooms:0,
   status:"Tersedia",
   image:"images/tanah-2.jpg",
-  gallery:["images/tanah-2.jpg"],
-  description:"Tanah pilihan dengan potensi pengembangan dan lokasi strategis."
+  gallery:[
+   "images/tanah-2.jpg",
+   "images/tanah-2-tampak-depan.jpg",
+   "images/tanah-2-akses-jalan.jpg",
+   "images/tanah-2-area-sekitar.jpg"
+  ],
+  description:"Tanah pilihan dengan lokasi strategis dan potensi pengembangan."
  }
 ];
-
+ 
 let currentPropertyId = null;
 let currentGalleryIndex = 0;
 
