@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090909">
-<title>ANDPROPERTY | Tangerang Strategis</title>
+<title>ANDPROPERTY | Jual Rumah & Tanah</title>
 <meta name="description" content="ANDPROPERTY menyediakan pilihan rumah dan tanah terbaik di Tangerang dan sekitarnya.">
 
 <style>
@@ -262,7 +263,7 @@ footer{border-top:1px solid var(--line);padding:35px 0;background:#080808}
 <header>
  <div class="container nav">
   <a href="#" class="logo">AND<span>PROPERTY</span>
-   <small>JUAL RUMAH & TANAH</small>
+   <small> TANGERANG STRATEGIS</small>
   </a>
   <nav class="nav-links">
    <a href="#beranda">Beranda</a>
@@ -575,4 +576,138 @@ function renderProperties(){
   rumah.length?rumah.map(createCard).join():
   '<div class="empty">Belum ada rumah yang sesuai pencarian.</div>';
 
- document.getElementById("tanahGrid"
+ document.getElementById("tanahGrid").innerHTML=
+  tanah.length?tanah.map(createCard).join():
+  '<div class="empty">Belum ada tanah yang tersedia.</div>';
+}
+
+/* DETAIL GALERI */
+function showDetail(id){
+ const p=properties.find(x=>x.id===id);
+ if(!p)return;
+
+ currentPropertyId=id;
+ currentGalleryIndex=0;
+
+ const gallery=p.gallery&&p.gallery.length?p.gallery:[{src:p.image,label:"Foto Properti"}];
+
+ document.getElementById("detailContent").innerHTML=`
+  <div class="gallery-main">
+   <img id="galleryMainImage"
+    src="${escapeHTML(gallery[0].src)}"
+    alt="${escapeHTML(p.name)}"
+    onclick="openLightbox()"
+    onerror="this.onerror=null;this.src='https://placehold.co/800x550/181816/d8b56d?text=FOTO+PROPERTI'">
+
+   ${gallery.length>1?`
+    <button class="gallery-arrow gallery-prev" onclick="changeGallery(-1)">‹</button>
+    <button class="gallery-arrow gallery-next" onclick="changeGallery(1)">›</button>
+    <div class="gallery-count" id="galleryCount">1 / ${gallery.length}</div>
+   `:""}
+  </div>
+
+  <div class="gallery-thumbs" id="galleryThumbs">
+   ${gallery.map((item,index)=>`
+    <button class="gallery-thumb ${index===0?'active':''}"
+     onclick="setGalleryImage(${index})">
+     <img src="${escapeHTML(item.src)}"
+      alt="${escapeHTML(item.label)}"
+      onerror="this.parentElement.classList.add('broken')">
+    </button>
+   `).join("")}
+  </div>
+
+  <p class="gallery-caption" id="galleryCaption">${escapeHTML(gallery[0].label)}</p>
+
+  <h2>${escapeHTML(p.name)}</h2>
+  <p>⌖ ${escapeHTML(p.location)}</p>
+  <div class="price">${formatRupiah(p.price)}</div>
+
+  <div class="detail-info">
+   <div><span>Jenis Properti</span><strong>${escapeHTML(p.type)}</strong></div>
+   <div><span>Status</span><strong>${escapeHTML(p.status)}</strong></div>
+   <div><span>Luas Tanah</span><strong>${p.land} m²</strong></div>
+   ${p.building?`<div><span>Luas Bangunan</span><strong>${p.building} m²</strong></div>`:""}
+   ${p.bedrooms?`<div><span>Kamar Tidur</span><strong>${p.bedrooms} Kamar</strong></div>`:""}
+   ${p.bathrooms?`<div><span>Kamar Mandi</span><strong>${p.bathrooms} Kamar</strong></div>`:""}
+  </div>
+
+  <p>${escapeHTML(p.description)}</p>
+
+  ${p.status==="Terjual"?
+   '<button class="btn btn-outline" disabled style="width:100%;margin-top:20px;opacity:.5">PROPERTI SUDAH TERJUAL</button>':
+   '<button class="btn btn-gold" style="width:100%;margin-top:20px" onclick="whatsappProperty(properties.find(x=>x.id===currentPropertyId))">TANYA PROPERTI VIA WHATSAPP ↗</button>'
+  }
+ `;
+
+ document.getElementById("detailModal").classList.add("active");
+ document.body.style.overflow="hidden";
+}
+
+/* GANTI FOTO */
+function setGalleryImage(index){
+ const p=properties.find(x=>x.id===currentPropertyId);
+ if(!p)return;
+
+ const gallery=p.gallery;
+ if(index<0||index>=gallery.length)return;
+
+ currentGalleryIndex=index;
+
+ document.getElementById("galleryMainImage").src=gallery[index].src;
+ document.getElementById("galleryCaption").textContent=gallery[index].label;
+
+ const count=document.getElementById("galleryCount");
+ if(count)count.textContent=(index+1)+" / "+gallery.length;
+
+ document.querySelectorAll(".gallery-thumb").forEach((thumb,i)=>{
+  thumb.classList.toggle("active",i===index);
+ });
+}
+function changeGallery(direction){
+ const p=properties.find(x=>x.id===currentPropertyId);
+ if(!p)return;
+ const total=p.gallery.length;
+ setGalleryImage((currentGalleryIndex+direction+total)%total);
+}
+
+/* LIGHTBOX */
+function openLightbox(){
+ const p=properties.find(x=>x.id===currentPropertyId);
+ if(!p)return;
+ document.getElementById("lightboxImage").src=p.gallery[currentGalleryIndex].src;
+ document.getElementById("lightbox").classList.add("active");
+}
+function closeLightbox(){
+ document.getElementById("lightbox").classList.remove("active");
+}
+function closeDetail(){
+ document.getElementById("detailModal").classList.remove("active");
+ closeLightbox();
+ document.body.style.overflow="";
+}
+
+/* TOMBOL KEYBOARD */
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"){
+  closeLightbox();
+  closeDetail();
+ }
+ if(document.getElementById("detailModal").classList.contains("active")){
+  if(e.key==="ArrowRight")changeGallery(1);
+  if(e.key==="ArrowLeft")changeGallery(-1);
+ }
+});
+
+/* FILTER */
+document.getElementById("searchRumah").addEventListener("input",renderProperties);
+document.getElementById("statusRumah").addEventListener("change",renderProperties);
+
+/* TAHUN FOOTER */
+document.getElementById("year").textContent=new Date().getFullYear();
+
+/* JALANKAN WEBSITE */
+renderProperties();
+</script>
+</body>
+</html>
