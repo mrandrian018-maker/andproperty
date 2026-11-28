@@ -7,15 +7,12 @@
 <meta name="theme-color" content="#090909">
 <title>ANDPROPERTY | Jual Rumah & Tanah</title>
 <meta name="description" content="Jual rumah dan tanah pilihan di Tangerang dan sekitarnya.">
+
 <style>
 :root{
- --black:#090909;
- --dark:#11110f;
- --card:#181816;
- --gold:#d8b56d;
- --gold2:#f1d89d;
- --white:#f7f5ef;
- --muted:#a6a297;
+ --black:#090909;--dark:#11110f;--card:#181816;
+ --gold:#d8b56d;--gold2:#f1d89d;
+ --white:#f7f5ef;--muted:#a6a297;
  --line:rgba(216,181,109,.22);
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -31,10 +28,7 @@ header{
  border-bottom:1px solid var(--line);
  backdrop-filter:blur(15px)
 }
-.nav{
- min-height:75px;display:flex;
- align-items:center;justify-content:space-between;gap:20px
-}
+.nav{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .logo{font-size:25px;font-weight:900;letter-spacing:2px}
 .logo span{color:var(--gold)}
 .logo small{display:block;font-size:9px;letter-spacing:4px;color:#aaa;margin-top:3px}
@@ -42,14 +36,12 @@ header{
 .nav-links a:hover{color:var(--gold)}
 .wa-button{
  background:linear-gradient(135deg,var(--gold2),var(--gold));
- color:#17130a!important;padding:12px 18px;
- border-radius:5px;font-weight:bold
+ color:#17130a!important;padding:12px 18px;border-radius:5px;font-weight:bold
 }
 
 .hero{
  min-height:590px;display:flex;align-items:center;
- background:
- linear-gradient(90deg,#090909 0%,rgba(9,9,9,.88) 45%,rgba(9,9,9,.35)),
+ background:linear-gradient(90deg,#090909 0%,rgba(9,9,9,.88) 45%,rgba(9,9,9,.35)),
  url('images/hero.jpg') center/cover no-repeat;
  border-bottom:1px solid var(--line)
 }
@@ -61,8 +53,7 @@ header{
 .hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
 .btn{
  display:inline-block;padding:14px 22px;border-radius:5px;
- font-size:12px;font-weight:bold;letter-spacing:1px;
- cursor:pointer;border:none
+ font-size:12px;font-weight:bold;letter-spacing:1px;cursor:pointer;border:none
 }
 .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17130a}
 .btn-outline{border:1px solid var(--gold);color:var(--gold);background:transparent}
@@ -80,10 +71,7 @@ section.content-section{padding:85px 0}
 .section-heading h2{font-size:clamp(28px,4vw,40px);margin:12px 0}
 .section-heading p{font-size:13px;color:var(--muted)}
 
-.filter-box{
- display:flex;gap:12px;flex-wrap:wrap;
- justify-content:center;margin-bottom:35px
-}
+.filter-box{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:35px}
 .filter-box input,.filter-box select{
  background:#171715;color:white;border:1px solid #38352d;
  border-radius:5px;padding:13px 15px;outline:none
@@ -93,38 +81,23 @@ section.content-section{padding:85px 0}
 .filter-box input:focus,.filter-box select:focus{border-color:var(--gold)}
 
 .property-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.property-card{
- background:var(--card);border:1px solid #302d25;
- border-radius:8px;overflow:hidden;transition:.3s
-}
+.property-card{background:var(--card);border:1px solid #302d25;border-radius:8px;overflow:hidden;transition:.3s}
 .property-card:hover{transform:translateY(-5px);border-color:var(--gold)}
 .property-image{height:235px;position:relative;background:#242424}
 .property-image img{width:100%;height:100%;object-fit:cover}
 .badge{
  position:absolute;top:14px;left:14px;padding:7px 12px;
- font-size:10px;font-weight:bold;background:#173c2a;
- color:#8ce0ad;border-radius:3px
+ font-size:10px;font-weight:bold;background:#173c2a;color:#8ce0ad;border-radius:3px
 }
 .badge.sold{background:#512222;color:#ffaaaa}
-.property-type{
- position:absolute;right:14px;top:14px;
- background:#111d;color:var(--gold);
- padding:7px 12px;font-size:10px;border-radius:3px
-}
+.property-type{position:absolute;right:14px;top:14px;background:#111d;color:var(--gold);padding:7px 12px;font-size:10px;border-radius:3px}
 .property-body{padding:20px}
 .property-body h3{font-size:19px;margin-bottom:8px}
 .location{font-size:12px;color:var(--muted)}
 .price{font-size:23px;color:var(--gold);font-weight:bold;margin:16px 0}
-.property-spec{
- display:flex;gap:13px;flex-wrap:wrap;
- border-top:1px solid #343127;padding-top:14px;
- color:#c1bcaf;font-size:11px
-}
+.property-spec{display:flex;gap:13px;flex-wrap:wrap;border-top:1px solid #343127;padding-top:14px;color:#c1bcaf;font-size:11px}
 .property-footer{display:flex;gap:10px;margin-top:20px}
-.property-footer button{
- flex:1;text-align:center;padding:11px 5px;
- font-size:11px;border-radius:4px;font-weight:bold
-}
+.property-footer button{flex:1;text-align:center;padding:11px 5px;font-size:11px;border-radius:4px;font-weight:bold;cursor:pointer}
 .detail-btn{background:transparent;color:var(--gold);border:1px solid var(--gold)}
 .contact-btn{background:var(--gold);color:#17130a;border:0}
 .contact-btn:disabled{opacity:.5;cursor:not-allowed}
@@ -137,12 +110,7 @@ section.content-section{padding:85px 0}
 .why-card h3{margin:12px 0}
 .why-card p{font-size:13px;color:var(--muted);line-height:1.8}
 
-.cta{
- text-align:center;padding:65px 20px;
- border:1px solid var(--line);
- background:linear-gradient(130deg,#1b1810,#10100e);
- border-radius:8px
-}
+.cta{text-align:center;padding:65px 20px;border:1px solid var(--line);background:linear-gradient(130deg,#1b1810,#10100e);border-radius:8px}
 .cta h2{font-size:clamp(25px,4vw,38px);margin:13px 0}
 .cta p{color:var(--muted);margin-bottom:25px;font-size:14px}
 
@@ -151,28 +119,81 @@ footer{border-top:1px solid var(--line);padding:35px 0;background:#080808}
 .footer-grid p{font-size:12px;color:var(--muted);margin-top:8px}
 
 .modal{
- position:fixed;inset:0;background:#000d;z-index:200;
+ position:fixed;inset:0;background:#000e;z-index:200;
  display:none;align-items:center;justify-content:center;padding:15px
 }
 .modal.active{display:flex}
 .modal-content{
  background:#171715;border:1px solid var(--gold);
- width:100%;max-width:650px;max-height:90vh;
+ width:100%;max-width:760px;max-height:92vh;
  overflow:auto;border-radius:9px;padding:23px
 }
-.modal-head{display:flex;justify-content:space-between;margin-bottom:15px}
-.close{background:none;color:white;border:0;font-size:27px;cursor:pointer}
-.modal-content img{width:100%;max-height:330px;object-fit:cover;border-radius:5px}
+.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}
+.close{background:none;color:white;border:0;font-size:29px;cursor:pointer}
 .modal-content h2{margin:15px 0 5px}
 .modal-content p{color:#c1bcaf;font-size:13px;line-height:1.8}
 .modal-content .price{margin:12px 0}
 .modal-content .btn{margin-top:20px;width:100%;text-align:center}
 
+/* GALERI FOTO DETAIL */
+.gallery-main{
+ position:relative;width:100%;height:390px;
+ background:#080808;border-radius:7px;overflow:hidden
+}
+.gallery-main img{
+ width:100%;height:100%;object-fit:contain;cursor:zoom-in
+}
+.gallery-arrow{
+ position:absolute;top:50%;transform:translateY(-50%);
+ width:42px;height:42px;border:1px solid #ffffff66;
+ border-radius:50%;background:#000a;color:white;
+ font-size:24px;cursor:pointer;z-index:2
+}
+.gallery-prev{left:12px}
+.gallery-next{right:12px}
+.gallery-count{
+ position:absolute;bottom:12px;right:12px;
+ background:#000b;color:white;padding:7px 12px;
+ border-radius:20px;font-size:11px
+}
+.gallery-thumbs{
+ display:flex;gap:9px;overflow-x:auto;padding:12px 0;
+ scrollbar-width:thin
+}
+.gallery-thumb{
+ flex:0 0 85px;height:65px;border:2px solid transparent;
+ border-radius:5px;overflow:hidden;cursor:pointer;background:#292929
+}
+.gallery-thumb.active{border-color:var(--gold)}
+.gallery-thumb img{width:100%;height:100%;object-fit:cover}
+.gallery-caption{font-size:11px!important;color:var(--gold)!important;margin-top:4px}
+.detail-info{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:10px;margin:17px 0
+}
+.detail-info div{
+ background:#22221e;border:1px solid #39352b;
+ padding:13px;border-radius:5px
+}
+.detail-info span{display:block;color:var(--muted);font-size:10px;margin-bottom:6px}
+.detail-info strong{font-size:14px;color:var(--gold)}
+
+/* FOTO DIPERBESAR */
+.lightbox{
+ position:fixed;inset:0;background:#000f;z-index:300;
+ display:none;align-items:center;justify-content:center;padding:15px
+}
+.lightbox.active{display:flex}
+.lightbox img{max-width:100%;max-height:88vh;object-fit:contain}
+.lightbox-close{
+ position:absolute;top:15px;right:20px;background:none;
+ border:0;color:white;font-size:38px;cursor:pointer
+}
+
 .floating-wa{
  position:fixed;bottom:22px;right:20px;z-index:90;
  background:#168b58;color:white;padding:14px 19px;
- border-radius:50px;font-size:12px;font-weight:bold;
- box-shadow:0 5px 20px #0008
+ border-radius:50px;font-size:12px;font-weight:bold;box-shadow:0 5px 20px #0008
 }
 
 @media(max-width:850px){
@@ -193,23 +214,24 @@ footer{border-top:1px solid var(--line);padding:35px 0;background:#080808}
  .property-image{height:230px}
  .filter-box input,.filter-box select{width:100%}
  .floating-wa{bottom:15px;right:12px}
+ .modal-content{padding:15px}
+ .gallery-main{height:260px}
+ .gallery-thumb{flex-basis:72px;height:58px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
  <div class="container nav">
-  <a href="#" class="logo">
-   AND<span>PROPERTY</span>
-   <small>JUAL RUMAH & TANAH</small>
-  </a>
+  <a href="#" class="logo">AND<span>PROPERTY</span><small>JUAL RUMAH & TANAH</small></a>
   <nav class="nav-links">
    <a href="#beranda">Beranda</a>
    <a href="#rumah">Rumah</a>
    <a href="#tanah">Tanah</a>
    <a href="#tentang">Tentang Kami</a>
-   <a class="wa-button" href="https://api.whatsapp.com/send?phone=628161844494" target="_blank" rel="noopener">HUBUNGI KAMI</a>
+   <a class="wa-button" href="https://wa.me/628161844494" target="_blank" rel="noopener">HUBUNGI KAMI</a>
   </nav>
  </div>
 </header>
@@ -222,7 +244,7 @@ footer{border-top:1px solid var(--line);padding:35px 0;background:#080808}
    <p>Temukan pilihan rumah dan tanah terbaik di Tangerang dan sekitarnya. Harga menarik, lokasi strategis, dan pilihan properti untuk masa depan Anda.</p>
    <div class="hero-buttons">
     <a href="#rumah" class="btn btn-gold">LIHAT PROPERTI ↗</a>
-    <a href="https://api.whatsapp.com/send?phone=628161844494&text=Halo%20ANDPROPERTY%2C%20saya%20ingin%20konsultasi%20properti." target="_blank" rel="noopener" class="btn btn-outline">KONSULTASI GRATIS</a>
+    <a href="https://wa.me/628161844494?text=Halo%20ANDPROPERTY%2C%20saya%20ingin%20konsultasi%20properti." target="_blank" rel="noopener" class="btn btn-outline">KONSULTASI GRATIS</a>
    </div>
   </div>
  </div>
@@ -287,7 +309,7 @@ footer{border-top:1px solid var(--line);padding:35px 0;background:#080808}
    <div class="eyebrow">FIND YOUR PROPERTY</div>
    <h2>Properti Impian Dimulai dari Sini.</h2>
    <p>Butuh informasi rumah atau tanah? Tim ANDPROPERTY siap membantu Anda.</p>
-   <a href="https://api.whatsapp.com/send?phone=628161844494&text=Halo%20ANDPROPERTY%2C%20saya%20ingin%20bertanya%20tentang%20properti." target="_blank" rel="noopener" class="btn btn-gold">HUBUNGI WHATSAPP ↗</a>
+   <a href="https://wa.me/628161844494?text=Halo%20ANDPROPERTY%2C%20saya%20ingin%20bertanya%20tentang%20properti." target="_blank" rel="noopener" class="btn btn-gold">HUBUNGI WHATSAPP ↗</a>
   </div>
  </div>
 </section>
@@ -306,9 +328,10 @@ footer{border-top:1px solid var(--line);padding:35px 0;background:#080808}
  </div>
 </footer>
 
-<a href="https://api.whatsapp.com/send?phone=628161844494&text=Halo%20ANDPROPERTY%2C%20saya%20ingin%20bertanya%20tentang%20rumah%20atau%20tanah."
+<a href="https://wa.me/628161844494?text=Halo%20ANDPROPERTY%2C%20saya%20ingin%20bertanya%20tentang%20rumah%20atau%20tanah."
  class="floating-wa" target="_blank" rel="noopener">☎ WHATSAPP ADMIN</a>
 
+<!-- MODAL DETAIL -->
 <div class="modal" id="detailModal" onclick="if(event.target===this)closeDetail()">
  <div class="modal-content">
   <div class="modal-head">
@@ -319,15 +342,18 @@ footer{border-top:1px solid var(--line);padding:35px 0;background:#080808}
  </div>
 </div>
 
+<!-- FOTO FULLSCREEN -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+ <button class="lightbox-close" onclick="closeLightbox()">×</button>
+ <img id="lightboxImage" src="" alt="Foto properti" onclick="event.stopPropagation()">
+</div>
+
 <script>
-// =====================================
-// NOMOR WHATSAPP ADMIN
-// =====================================
 const WA_ADMIN = "628161844494";
 
 // =====================================
 // DATA PROPERTI
-// Edit bagian ini untuk menambah listing.
+// GALERI BISA DITAMBAHKAN PER RUMAH
 // =====================================
 const properties = [
  {
@@ -341,21 +367,38 @@ const properties = [
   bedrooms:2,
   bathrooms:1,
   status:"Tersedia",
-  image:"rumah-1.jpg",
+  image:"images/rumah-1.jpg",
+  gallery:[
+   "images/rumah-1.jpg",
+   "images/rumah-1-ruang-tamu.jpg",
+   "images/rumah-1-kamar-tidur.jpg",
+   "images/rumah-1-kamar-mandi.jpg",
+   "images/rumah-1-dapur.jpg",
+   "images/rumah-1-teras.jpg"
+  ],
   description:"Rumah minimalis dengan desain nyaman untuk keluarga. Lokasi strategis di kawasan Lebak Wangi, Tangerang."
  },
  {
   id:2,
   type:"Rumah",
-  name:"Rumah Modern Tangerang",
-  location:"Tangerang, Banten",
-  price:285000000,
+  name:"Perumahan Tangerang Residence",
+  location:"Tanah Merah, Sepatan Timur, Tangerang,",
+  price:395000000,
   land:72,
-  building:50,
+  building:72,
   bedrooms:2,
   bathrooms:1,
   status:"Tersedia",
   image:"images/rumah-2.jpg",
+  gallery:[
+   "images/rumah-2.jpg"
+  "images/rumah-2.jpg",
+   "images/rumah-2-ruang-tamu.jpg",
+   "images/rumah-2-kamar-tidur.jpg",
+   "images/rumah-2-kamar-mandi.jpg",
+   "images/rumah-2-dapur.jpg",
+   "images/rumah-2-teras.jpg"
+  ],
   description:"Rumah modern dengan lingkungan nyaman dan akses mudah ke berbagai fasilitas."
  },
  {
@@ -370,6 +413,7 @@ const properties = [
   bathrooms:2,
   status:"Terjual",
   image:"images/rumah-3.jpg",
+  gallery:["images/rumah-3.jpg"],
   description:"Rumah keluarga dengan ukuran luas dan lingkungan hunian yang nyaman."
  },
  {
@@ -384,6 +428,7 @@ const properties = [
   bathrooms:0,
   status:"Tersedia",
   image:"images/tanah-1.jpg",
+  gallery:["images/tanah-1.jpg"],
   description:"Tanah kavling cocok untuk pembangunan rumah pribadi maupun investasi."
  },
  {
@@ -398,15 +443,17 @@ const properties = [
   bathrooms:0,
   status:"Tersedia",
   image:"images/tanah-2.jpg",
+  gallery:["images/tanah-2.jpg"],
   description:"Tanah pilihan dengan potensi pengembangan dan lokasi strategis."
  }
 ];
 
+let currentPropertyId = null;
+let currentGalleryIndex = 0;
+
 function formatRupiah(value){
  return new Intl.NumberFormat("id-ID",{
-  style:"currency",
-  currency:"IDR",
-  maximumFractionDigits:0
+  style:"currency",currency:"IDR",maximumFractionDigits:0
  }).format(value);
 }
 
@@ -416,13 +463,9 @@ function escapeHTML(value){
  })[c]);
 }
 
-// =====================================
-// WHATSAPP: SEMUA TOMBOL PAKAI FUNGSI INI
-// =====================================
 function openWhatsApp(message){
- const url="https://api.whatsapp.com/send?phone="+WA_ADMIN+
- "&text="+encodeURIComponent(message);
- window.open(url,"_blank","noopener");
+ const url="https://wa.me/"+WA_ADMIN+"?text="+encodeURIComponent(message);
+ window.open(url,"_blank");
 }
 
 function whatsappProperty(p){
@@ -456,7 +499,7 @@ function createCard(p){
     ${p.bathrooms?`<span>◈ ${escapeHTML(p.bathrooms)} KM</span>`:""}
    </div>
    <div class="property-footer">
-    <button class="detail-btn" onclick="showDetail(${Number(p.id)})">DETAIL</button>
+    <button class="detail-btn" onclick="showDetail(${Number(p.id)})">DETAIL FOTO</button>
     <button class="contact-btn" ${sold?'disabled':''}
      onclick="whatsappProperty(properties.find(x=>x.id===${Number(p.id)}))">
      ${sold?'SUDAH TERJUAL':'TANYA UNIT'}
@@ -479,46 +522,140 @@ function renderProperties(){
  const tanah=properties.filter(p=>p.type==="Tanah");
 
  document.getElementById("rumahGrid").innerHTML=
- rumah.length?rumah.map(createCard).join():
- '<div class="empty">Belum ada rumah yang sesuai pencarian.</div>';
+  rumah.length?rumah.map(createCard).join():
+  '<div class="empty">Belum ada rumah yang sesuai pencarian.</div>';
 
  document.getElementById("tanahGrid").innerHTML=
- tanah.length?tanah.map(createCard).join():
- '<div class="empty">Belum ada tanah yang tersedia.</div>';
+  tanah.length?tanah.map(createCard).join():
+  '<div class="empty">Belum ada tanah yang tersedia.</div>';
 }
 
+// =====================================
+// DETAIL DAN GALERI FOTO
+// =====================================
 function showDetail(id){
  const p=properties.find(x=>x.id===id);
  if(!p)return;
 
+ currentPropertyId=id;
+ currentGalleryIndex=0;
+
+ const gallery=p.gallery&&p.gallery.length?p.gallery:[p.image];
+
  document.getElementById("detailContent").innerHTML=`
-  <img src="${escapeHTML(p.image)}" alt="${escapeHTML(p.name)}"
-   onerror="this.src='https://placehold.co/800x550/181816/d8b56d?text=ANDPROPERTY'">
-  <div style="margin-top:17px">
+  <div class="gallery-main">
+   <img id="galleryMainImage" src="${escapeHTML(gallery[0])}"
+    alt="${escapeHTML(p.name)}" onclick="openLightbox()"
+    onerror="this.onerror=null;this.src='https://placehold.co/800x550/181816/d8b56d?text=FOTO+PROPERTI'">
+
+   ${gallery.length>1?`
+    <button class="gallery-arrow gallery-prev" onclick="changeGallery(-1)">‹</button>
+    <button class="gallery-arrow gallery-next" onclick="changeGallery(1)">›</button>
+    <div class="gallery-count" id="galleryCount">1 / ${gallery.length}</div>
+   `:""}
+  </div>
+
+  <div class="gallery-thumbs" id="galleryThumbs">
+   ${gallery.map((src,index)=>`
+    <button class="gallery-thumb ${index===0?'active':''}"
+     onclick="setGalleryImage(${index})">
+     <img src="${escapeHTML(src)}" alt="Foto ${index+1}"
+      onerror="this.style.opacity='.2'">
+    </button>
+   `).join("")}
+  </div>
+  <p class="gallery-caption">KLIK FOTO UNTUK MELIHAT UKURAN PENUH</p>
+
+  <div style="margin-top:20px">
    <div class="eyebrow">${escapeHTML(p.type)} • ${escapeHTML(p.status)}</div>
    <h2>${escapeHTML(p.name)}</h2>
    <p>⌖ ${escapeHTML(p.location)}</p>
    <div class="price">${formatRupiah(p.price)}</div>
-   <p>
-    Luas tanah: ${p.land||"-"} m²<br>
-    Luas bangunan: ${p.building||"-"} m²<br>
-    Kamar tidur: ${p.bedrooms||"-"}<br>
-    Kamar mandi: ${p.bathrooms||"-"}
-   </p>
+
+   <div class="detail-info">
+    <div><span>LUAS TANAH</span><strong>${p.land||"-"} m²</strong></div>
+    <div><span>LUAS BANGUNAN</span><strong>${p.building||"-"} m²</strong></div>
+    <div><span>KAMAR TIDUR</span><strong>${p.bedrooms||"-"}</strong></div>
+    <div><span>KAMAR MANDI</span><strong>${p.bathrooms||"-"}</strong></div>
+   </div>
+
    <h3 style="margin-top:17px">Deskripsi Properti</h3>
    <p>${escapeHTML(p.description)}</p>
+
    ${p.status==="Tersedia"?
-    `<button class="btn btn-gold" onclick="whatsappProperty(properties.find(x=>x.id===${p.id}))">TANYAKAN VIA WHATSAPP</button>`:
+    `<button class="btn btn-gold" style="width:100%;margin-top:20px"
+     onclick="whatsappProperty(properties.find(x=>x.id===${p.id}))">
+     TANYAKAN VIA WHATSAPP
+    </button>`:
     `<p style="color:#ff9999;margin-top:20px;font-weight:bold">PROPERTI INI SUDAH TERJUAL</p>`
    }
   </div>
  `;
+
  document.getElementById("detailModal").classList.add("active");
+}
+
+function setGalleryImage(index){
+ const p=properties.find(x=>x.id===currentPropertyId);
+ if(!p)return;
+
+ const gallery=p.gallery&&p.gallery.length?p.gallery:[p.image];
+ if(index<0||index>=gallery.length)return;
+
+ currentGalleryIndex=index;
+
+ const main=document.getElementById("galleryMainImage");
+ if(main){
+  main.src=gallery[index];
+  main.onerror=function(){
+   this.onerror=null;
+   this.src="https://placehold.co/800x550/181816/d8b56d?text=FOTO+PROPERTI";
+  };
+ }
+
+ const count=document.getElementById("galleryCount");
+ if(count)count.textContent=(index+1)+" / "+gallery.length;
+
+ document.querySelectorAll(".gallery-thumb").forEach((thumb,i)=>{
+  thumb.classList.toggle("active",i===index);
+  if(i===index)thumb.scrollIntoView({block:"nearest",inline:"nearest",behavior:"smooth"});
+ });
+}
+
+function changeGallery(direction){
+ const p=properties.find(x=>x.id===currentPropertyId);
+ if(!p)return;
+ const gallery=p.gallery&&p.gallery.length?p.gallery:[p.image];
+ const next=(currentGalleryIndex+direction+gallery.length)%gallery.length;
+ setGalleryImage(next);
+}
+
+function openLightbox(){
+ const image=document.getElementById("galleryMainImage");
+ if(!image)return;
+ document.getElementById("lightboxImage").src=image.src;
+ document.getElementById("lightbox").classList.add("active");
+}
+
+function closeLightbox(){
+ document.getElementById("lightbox").classList.remove("active");
 }
 
 function closeDetail(){
  document.getElementById("detailModal").classList.remove("active");
+ closeLightbox();
 }
+
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"){
+  closeLightbox();
+  closeDetail();
+ }
+ if(document.getElementById("detailModal").classList.contains("active")){
+  if(e.key==="ArrowRight")changeGallery(1);
+  if(e.key==="ArrowLeft")changeGallery(-1);
+ }
+});
 
 document.getElementById("year").textContent=new Date().getFullYear();
 renderProperties();
